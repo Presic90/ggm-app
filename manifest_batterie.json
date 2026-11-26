@@ -1,0 +1,16 @@
+{
+  "name": "GGM - Monitoraggio Batterie",
+  "short_name": "GGM Batterie",
+  "start_url": "./batterie.html",
+  "display": "standalone",
+  "background_color": "#041218",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "./icona_batterie.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

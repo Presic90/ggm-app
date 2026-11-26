@@ -1,0 +1,16 @@
+{
+  "name": "GGM - HUB & Magazzino",
+  "short_name": "GGM HUB",
+  "start_url": "./hub.html",
+  "display": "standalone",
+  "background_color": "#071A2F",
+  "theme_color": "#071A2F",
+  "icons": [
+    {
+      "src": "./icona_hub.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
